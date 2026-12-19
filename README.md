@@ -30,9 +30,13 @@ I build reliable, maintainable web and mobile applications, from backend APIs an
 
 **Cloud & DevOps:** Azure DevOps, Azure, AWS, Docker, CI/CD, GitHub
 
-## Selected work
+## Featured projects
 
-I use this profile to share practical projects, reusable components and examples of my development work. Explore the repositories pinned below for code samples and project details.
+| Project | What it demonstrates |
+|---|---|
+| [Loan Management System](https://github.com/SAISUDHEERREDDY/Loan-Management-System) | ASP.NET Core 5, Entity Framework Core, SQL Server and MVC |
+| [DatingApp](https://github.com/SAISUDHEERREDDY/DatingApp) | A mobile solution structured for Android, iOS and shared code |
+| [SenseWire](https://github.com/SAISUDHEERREDDY/SenseWire) | IoT remote-monitoring solution with Azure upstream components |
 
 ## Let's connect
 
